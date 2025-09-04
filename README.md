@@ -1,1 +1,1 @@
-# MT7042-Deep_Learning
+# MT7042-Deep Learning
